@@ -5,8 +5,7 @@
 Built in Python with `librosa` for music analysis and `pygame` for real-time animation. Runs entirely on a laptop, no robot hardware or GPU needed.
 
 
-
-https://github.com/user-attachments/assets/1fb0e8d9-6b8a-4ef7-933a-7c003aa9c9c2
+https://github.com/user-attachments/assets/6eaac543-3ec5-4325-b940-6b4f064f802d
 
 
 
