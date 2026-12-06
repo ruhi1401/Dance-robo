@@ -4,9 +4,12 @@
 
 Built in Python with `librosa` for music analysis and `pygame` for real-time animation. Runs entirely on a laptop, no robot hardware or GPU needed.
 
-<!-- Add a screenshot or GIF of the running app here, then delete this line:
-![Dance Robot demo](docs/demo.gif)
--->
+
+
+https://github.com/user-attachments/assets/1fb0e8d9-6b8a-4ef7-933a-7c003aa9c9c2
+
+
+
 
 ## Features
 
@@ -123,7 +126,3 @@ The tests cover key detection, skeleton geometry, mirroring, mood classification
 ## Tech stack
 
 Python · librosa · NumPy · pygame-ce
-
-## License
-
-MIT, see [LICENSE](LICENSE).
