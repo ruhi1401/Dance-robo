@@ -115,13 +115,6 @@ The tests cover key detection, skeleton geometry, mirroring, mood classification
 - Beat tracking is automatic, so tempo can be slightly off on some songs (use `--offset` or try a different song).
 - The robot is 2D, with a cheap squeeze effect to suggest spinning.
 
-## Roadmap
-
-- [ ] Live microphone mode with online beat tracking
-- [ ] Learn real dance moves from webcam pose capture (MediaPipe) and generate choreography with a sequence model
-- [ ] 3D humanoid in PyBullet / MuJoCo trained with reinforcement learning
-- [ ] Export the performance to video
-
 ## Tech stack
 
 Python · librosa · NumPy · pygame-ce
